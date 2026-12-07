@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.06b
+
+- genAI demo board (#10): build plan, wiring, RDXA run sheet, Claude prompts, MicroPython + Arduino code for CW beacon, PA-sense meter and fix-a-bug demos; laptop pytest suite for the Morse timing.
+
 ## 2026.12.06
 
 - Initial backlog: 10 RP2350 project ideas in three tiers, with best-fit hardware for each.

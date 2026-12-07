@@ -2,7 +2,7 @@
 
 A backlog of RP2350 microcontroller projects for a ham radio station, with the best-fit hardware called out for each one. It's a companion to [esp8266-project-ideas](https://github.com/rusk2ua/esp8266-project-ideas).
 
-**Version:** 2026.12.06
+**Version:** 2026.12.06b
 
 ## Hardware on hand
 
@@ -47,7 +47,7 @@ Status: `idea` → `planned` → `building` → `done`
 | 7 | **Optical receiver DSP back end**: I2S codec, CW peak filter + AGC ahead of the TDA2050, optional CW decoder on OLED; pairs with [optical-receive-chain](https://github.com/rusk2ua/optical-receive-chain) | XIAO RP2350 + PCM1808/PCM5102 | idea |
 | 8 | **Optical beacon v2**: GPS-disciplined Q65 tone generation, multiple LED channels; successor to [ve2ug-optical-beacon-project](https://github.com/rusk2ua/ve2ug-optical-beacon-project) only if the ESP8266 starts limiting | XIAO RP2350 + GPS | idea |
 | 9 | **Bench tools**: sigrok-compatible logic analyzer, SWD debug probe | Raspberry Pi Pico 2 (more pins than the XIAO) | idea |
-| 10 | **genAI demo board**: live demo of AI-assisted embedded development (MicroPython + PIO written with Claude) for [hamradiogenai](https://github.com/rusk2ua/hamradiogenai) talks | XIAO RP2350 | **planned** |
+| 10 | **[genAI demo board](projects/genai-demo/)**: live demo of AI-assisted embedded development (MicroPython + PIO written with Claude) for [hamradiogenai](https://github.com/rusk2ua/hamradiogenai) talks | XIAO RP2350 | **building** |
 
 ### Keep on other hardware
 
