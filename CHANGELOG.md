@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.07
+
+- "Boards on hand" inventory: 2× XIAO RP2350, 3× ESP32-C5, 3× ESP32-C6, 8× ESP32-C3, 2× ESP32-S3, with the best use for each.
+
 ## 2026.12.06b
 
 - genAI demo board (#10): build plan, wiring, RDXA run sheet, Claude prompts, MicroPython + Arduino code for CW beacon, PA-sense meter and fix-a-bug demos; laptop pytest suite for the Morse timing.

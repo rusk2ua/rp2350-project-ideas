@@ -2,12 +2,21 @@
 
 A backlog of RP2350 microcontroller projects for a ham radio station, with the best-fit hardware called out for each one. It's a companion to [esp8266-project-ideas](https://github.com/rusk2ua/esp8266-project-ideas).
 
-**Version:** 2026.12.06b
+**Version:** 2026.12.07
 
-## Hardware on hand
+## Boards on hand
 
-- **Seeed Studio XIAO RP2350**: RP2350 (dual Cortex-M33 or Hazard3 RISC-V at 150 MHz), 520 KB SRAM, 2 MB flash, 19 GPIO (11 on the edge, 8 on back pads), 3 ADC inputs, RGB LED, Li-ion charger with battery-voltage sense. No Wi-Fi or Bluetooth.
-- See [docs/xiao-rp2350-notes.md](docs/xiao-rp2350-notes.md) for pin assignments, stepping/E9 notes, and gotchas.
+| Qty | Board | Radio | Best used for |
+|---|---|---|---|
+| 2 | Seeed Studio XIAO RP2350 (arriving Dec 10, 2026) | none | Exact timing (PIO), wired I/O, audio DSP, fail-safe keying; the genAI demo pair (one MicroPython, one Arduino) |
+| 3 | ESP32-C5 | dual-band Wi-Fi 6 (2.4 + 5 GHz), BLE, 802.15.4 | Zigbee sniffer ([esp32xbee](https://github.com/rusk2ua/esp32xbee)); 5 GHz telemetry links that stay clear of the 902/2304/5760 weak-signal segments |
+| 3 | ESP32-C6 | 2.4 GHz Wi-Fi 6, BLE, 802.15.4 (Zigbee/Thread) | Radio side of remtlm (Zigbee parallel PAN or ESP-NOW); general Wi-Fi/Zigbee nodes |
+| 8 | ESP32-C3 | 2.4 GHz Wi-Fi, BLE | Cheap single-purpose Wi-Fi/BLE nodes, ESP-NOW endpoints, test fixtures; enough on hand to spare a few for workshop loaners |
+| 2 | ESP32-S3 | 2.4 GHz Wi-Fi, BLE | USB host/device, displays and cameras, heavier on-board processing (vector instructions, PSRAM on most boards) |
+
+Also in service elsewhere: ESP8266 D1 minis (moon tracker, optical beacon) and Arduino Nanos (remkey).
+
+The XIAO RP2350 itself: RP2350 (dual Cortex-M33 or Hazard3 RISC-V at 150 MHz), 520 KB SRAM, 2 MB flash, 19 GPIO (11 on the edge, 8 on back pads), 3 ADC inputs, RGB LED, Li-ion charger with battery-voltage sense. See [docs/xiao-rp2350-notes.md](docs/xiao-rp2350-notes.md) for pin assignments, stepping/E9 notes, and gotchas.
 
 ## Where the RP2350 is the right choice
 
