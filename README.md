@@ -2,7 +2,7 @@
 
 A backlog of RP2350 microcontroller projects for a ham radio station, with the best-fit hardware called out for each one. It's a companion to [esp8266-project-ideas](https://github.com/rusk2ua/esp8266-project-ideas).
 
-**Version:** 2026.12.07
+**Version:** 2026.12.10
 
 ## Boards on hand
 

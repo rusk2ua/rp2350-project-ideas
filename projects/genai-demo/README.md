@@ -83,5 +83,5 @@ After the talk, restore the good file with `git checkout -- micropython/morse.py
 
 ## What has and hasn't been tested
 
-- **Tested here:** `morse.py` passes all 6 laptop tests, and the planted-bug copy fails exactly 2 (`test_paris_is_50_units`, `test_character_gap_is_three_units`). All MicroPython files byte-compile.
-- **Not tested yet:** nothing has run on a real XIAO RP2350. That covers the PIO sidetone, the NeoPixel on GPIO22/23, the internal temperature reading on ADC 4, and the SSD1306 on I2C1. The Arduino sketches haven't been compiled. Expect to adjust pins or library details on first run.
+- **Tested here:** `morse.py` passes all 6 laptop tests, and the planted-bug copy fails exactly 2 (`test_paris_is_50_units`, `test_character_gap_is_three_units`). All MicroPython files byte-compile. On a real XIAO RP2350 (A3 stepping, MicroPython v1.29.0): the RGB NeoPixel on GPIO22 with power enable on GPIO23 works.
+- **Not tested yet:** the full demo scripts haven't run on hardware yet. That covers the PIO sidetone, the internal temperature reading on ADC 4, and the SSD1306 on I2C1. The Arduino sketches haven't been compiled. Expect to adjust pins or library details on first run.
