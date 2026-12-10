@@ -6,3 +6,6 @@ venv/
 .env
 *.local
 build/
+
+# personal copies of demo scripts (e.g. with your own callsign)
+my_*.py
